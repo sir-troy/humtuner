@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://humtuner.useful-indeed.com/sitemap.xml
